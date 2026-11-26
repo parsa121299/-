@@ -1,2 +1,3 @@
 # -
-ارتباط با من تو ریدمی
+ارتباطی:
+`https://rubika.ir/joing/BCADGBDBF0VQRWKZQFQLRIGLKACQDVDC`
